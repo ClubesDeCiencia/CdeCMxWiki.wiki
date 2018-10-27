@@ -1,5 +1,6 @@
   * [Home](./Home)
   * [Timeline Global](./Timeline)
+  * [Directorio](./Directorio)
   * [Instructores](./Instructors)
      * [Instructores MX](./InstructorsMX)
   * [Team CdeCMx](./Team-CdeCMx)
