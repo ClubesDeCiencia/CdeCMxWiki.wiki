@@ -1,6 +1,6 @@
   * [Home](./Home)
-  * [Quick Start](./Introduccion)
-   * [Instructores](./Instructors)
+  * [Timeline Global](./Timeline)
+  * [Instructores](./Instructors)
      * [Instructores MX](./InstructorsMX)
   * [Team CdeCMx](./Team-CdeCMx)
      * [Recursos](./Recursos)
