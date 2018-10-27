@@ -2,7 +2,7 @@
   * [Quick Start](./Introduccion)
    * [Instructores](./Instructors)
      * [Instructores MX](./InstructorsMX)
-  * [Team CdeCMx](./Team_CdeCMx)
+  * [Team CdeCMx](./Team-CdeCMx)
      * [Recursos](./Recursos)
      * [Que se hace cada mes?](./TeamCdeCMxMesConMes)
 
