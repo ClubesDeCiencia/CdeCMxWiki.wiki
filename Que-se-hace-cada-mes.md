@@ -13,7 +13,7 @@
 
 ## Semana CdeCMx (días): 
 
-** Primer día:** Presentarse con instructores, describir nuevamente que pasar durante la semana, darles la copia de los reglamentos, pasar contacto de emergencia.
+**Primer día:** Presentarse con instructores, describir nuevamente que pasar durante la semana, darles la copia de los reglamentos, pasar contacto de emergencia.
 
 **Segundo dia:**
 
