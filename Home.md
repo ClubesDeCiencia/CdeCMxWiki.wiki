@@ -1,10 +1,10 @@
-Clubes de Ciencia Mexico
 
-Bienvenidos
 
-Expandir el acceso a educación científica de la más alta calidad y motivar a la siguiente generación de científicos, tecnólogos e innovadores del país mediante la creación de redes de talento internacional.
+Bienvenidos a la pagina de informacion de Clubes de Ciencia Mexico
 
-<div style="text-align:center"><img src ="https://github.com/ClubesDeCiencia/CdeCWiki/blob/master/img/logo10241024.png" width="300"/></div>
+Nuestra mision es expandir el acceso a educación científica de la más alta calidad y motivar a la siguiente generación de científicos, tecnólogos e innovadores del país mediante la creación de redes de talento internacional.
+
+<div style="text-align:center"><img src ="https://github.com/ClubesDeCiencia/CdeCMxWiki/blob/master/img/clubes_logo.png="1000"/></div>
 
 
 
