@@ -5,9 +5,9 @@
 
 ## Etapa Post-Seleccion de instructores
 
-### Material
+### 1. Material
 
-### Syllabus
+### 2. Syllabus
 
 ## Etapa Convocatoria de Estudiantes.
 
