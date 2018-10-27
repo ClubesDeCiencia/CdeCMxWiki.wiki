@@ -38,5 +38,56 @@
 #### Alcohol and Other Impairments
 #### Sexual Harassment
 
+### Instructor Liability Waiver and IP and image License
 
-Instructors US
+### Students and Instructors Safety Guidance
+
+#### Instructors Commitment to Students Safety
+
+#### Equipment, Facilities, Safety Precautions, and Safety Equipment.
+
+#### Field Trips
+
+#### Medical emergencies 
+
+[safety@clubesdeciencia.mx](safety@clubesdeciencia.mx)
+
+### The Week (Clubes)
+
+#### Sunday
+1. Ice Breakers / Introductions
+
+#### Monday
+2. Coffee Break
+
+#### Tuesday
+
+#### Wednesday
+
+#### Thursday
+
+#### Friday
+
+#### Saturday
+1. Closing Event
+ * Science Fair
+ * Presentations
+
+### Travel to Mexico
+
+#### Hotel
+
+#### Flight
+
+#### Money
+
+#### Meals
+
+### Contacto
+
+
+
+
+
+ 
+
