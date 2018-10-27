@@ -1,3 +1,3 @@
-Timeline de las los tiempos de Clubes
+Timeline Global de las los tiempos de Clubes
 
 Edicion 2019:
